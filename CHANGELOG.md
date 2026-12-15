@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.5.0](https://github.com/mozilla/terraform-provider-anthropic/compare/v0.4.0...v0.5.0) (2026-12-15)
+
+
+### Features
+
+* add anthropic_claude_tag_slack_workspace resource ([#25](https://github.com/mozilla/terraform-provider-anthropic/issues/25)) ([091c045](https://github.com/mozilla/terraform-provider-anthropic/commit/091c045188b87d62f70d75096616492b04af15c6))
+
 ## [0.4.0](https://github.com/mozilla/terraform-provider-anthropic/compare/v0.3.0...v0.4.0) (2026-11-30)
 
 
